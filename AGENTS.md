@@ -12,7 +12,7 @@ Statická one-page prezentace webového studia NS Web. Žádný build systém, �
 
 Stav po fázi 1 (už hotovo, neopravuj znovu): obrázky ve WebP (~300 kB celkem), ikony inline SVG (Lucide odstraněno), Devicon zafixován na 2.16.0, web funguje bez JS (`.js` class gating), `prefers-reduced-motion` respektováno, a11y (skip link, `<main>`, aria-expanded/controls, `:focus-visible`), FAQ grid-rows animace, JSON-LD s FAQPage.
 
-Externí služby: **Formspree endpoint `https://formspree.io/f/mlgpbwbj` — NIKDY neměnit**, Google Fonts (Inter — viz úkol T1), Devicon CDN (viz úkol T7).
+Externí služby: **Formspree endpoint `[odstraněno]` — NIKDY neměnit**, Google Fonts (Inter — viz úkol T1), Devicon CDN (viz úkol T7).
 
 ## Jak testovat
 
@@ -247,7 +247,7 @@ Sekční hairline linky z T4 (pod eyebrow číslováním) se při vstupu do view
 
 ## Rozhodnutí pro majitele (NEIMPLEMENTUJ bez potvrzení — jen připomeň v závěrečném reportu)
 
-- **D1 — E-mail:** `nutiljkb@gmail.com` v kontaktu/JSON-LD podkopává prémiovost. Doporučení: zřídit `studio@ns-web.com` (forwarding na gmail stačí) a vyměnit všude.
+- **D1 — E-mail:** `[odstraněno]` v kontaktu/JSON-LD podkopává prémiovost. Doporučení: zřídit `studio@ns-web.com` (forwarding na gmail stačí) a vyměnit všude.
 - **D2 — „Dva studenti":** upřímné, ale snižuje vnímanou hodnotu. Alternativa: „Malé studio. Plná pozornost každému projektu." Studentská identita může zůstat v bio textech.
 - **D3 — Portfolio domény:** projekty běží na netlify.app/github.io subdoménách — nepodporuje claim o vlastních doménách. Doporučení: aspoň vlajkový projekt přesunout na vlastní doménu.
 - **D4 — OG image:** po redesignu vygenerovat nový `og-image.png` s novou typografií (1200×630), ať sdílené náhledy ladí s webem.

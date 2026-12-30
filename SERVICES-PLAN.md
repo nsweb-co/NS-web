@@ -34,7 +34,7 @@ Pages live in a new `/sluzby/` folder. Czech slugs (Czech market = Czech SEO key
 3. **Shared JS:** subpages load the same `/script.js`. Add null-guards to every init function that assumes homepage elements exist (`initRotatingWords`, `initStatsCounter`, `initScrollSpy`, `initTimeline`, `initHeroReveal`, etc. — anything using `getElementById`/`querySelector` without a check). `forEach` over empty NodeLists is already safe.
 4. **Language:** subpages are **Czech-only for now**. Hide the CZ/EN switcher on subpages (simply don't include the `<li class="lang-switcher">` in their nav). EN versions of subpages are a later phase. Homepage keeps its existing CZ/EN behavior untouched.
 5. **Design language:** every subpage keeps the full homepage atmosphere — dark theme (`body.clean-theme`), custom cursor, dot-grid background + cursor glow, film grain, scroll progress bar, blur-reveal animations, section numbering `(01)`, mono eyebrow labels, Instrument Serif italic `<em>` accents in headings.
-6. **Leads tagging:** each subpage embeds the same Formspree form (`https://formspree.io/f/mlgpbwbj`) with an extra hidden field: `<input type="hidden" name="sluzba" value="SEO">` (per page) so inquiries arrive labeled.
+6. **Leads tagging:** each subpage embeds the same Formspree form (`[odstraněno]`) with an extra hidden field: `<input type="hidden" name="sluzba" value="SEO">` (per page) so inquiries arrive labeled.
 7. **Known repo gotcha:** never attach IntersectionObserver to a clip-path-collapsed element — observe an unclipped ancestor (this already bit us with portfolio images; pattern is in `script.js`).
 
 ---
@@ -65,7 +65,7 @@ Every page follows the same skeleton. Build it once (as the first page, `sluzby/
      - eyebrow: "Služba (0X)"
      - H1 with serif-italic <em> accent, e.g. "Weby, které <em>prodávají</em>"
      - 1–2 sentence subtitle
-     - CTA row: [Nezávazná poptávka →] (#kontakt) + [Zavolat] (tel:+420603931900)
+     - CTA row: [Nezávazná poptávka →] (#kontakt) + [Zavolat] ([odstraněno])
 
   ② CO NABÍZÍME — "(01) Co nabízíme"
      - grid of .spotlight-card items (reuse existing component incl. spotlight hover),
@@ -81,7 +81,7 @@ Every page follows the same skeleton. Build it once (as the first page, `sluzby/
 
   ⑥ CTA / KONTAKT — id="kontakt"
      - reuse .contact-box with the Formspree form + hidden `sluzba` field
-     - alt line: "nebo napište přímo: nutiljkb@gmail.com"
+     - alt line: "nebo napište přímo: [odstraněno]"
 
   FOOTER — same as homepage + new "Služby" link column listing all 11 subpages
   <script src="/script.js">

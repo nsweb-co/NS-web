@@ -1718,15 +1718,6 @@ ul {
     border-radius: inherit;
 }
 
-.team-photo-lukas {
-    object-position: top;
-    transform: scale(1.15);
-}
-
-.team-photo-kuba {
-    object-position: 50% 35%;
-}
-
 .team-role a {
     color: inherit;
     text-decoration: underline;

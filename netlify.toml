@@ -1,0 +1,9 @@
+# Web je vypnutý: publikuje se jen složka offline/, ne zbytek repozitáře.
+[build]
+  publish = "offline"
+  command = ""
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
